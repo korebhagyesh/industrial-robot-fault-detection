@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1,Balanced_Accuracy
+Majority-Class Baseline,0.9238095238095239,0.0,0.0,0.0,0.5

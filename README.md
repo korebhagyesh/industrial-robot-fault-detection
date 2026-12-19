@@ -334,4 +334,4 @@ https://doi.org/10.1007/978-3-031-63851-0_6
 Master of Engineering — Mechatronics and Robotics  
 Hochschule Schmalkalden, Germany
 
-Research-based engineering portfolio project.
+Research based engineering project.

@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1,Balanced_Accuracy,Algorithm,Feature_Group,Average_Precision,Threshold,Features,Quantile,False_Positive_Rate,True_Positives,True_Negatives,False_Positives,False_Negatives,Selection
+Engineered_58,0.9238095238095239,0.5,0.275,0.3548387096774194,0.626159793814433,Random Forest,Engineered_58,0.4197119322995694,0.5,58.0,,0.02268041237113402,11,474,11,29,Highest_F1
+Engineered_58,0.88,0.2830188679245283,0.375,0.3225806451612903,0.6483247422680412,Random Forest,Engineered_58,0.4197119322995694,0.4,58.0,,0.07835051546391752,15,447,38,25,Highest_Recall_FPR_10

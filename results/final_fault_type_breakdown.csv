@@ -1,0 +1,9 @@
+Fault_Type,Observations,Flagged,Flag_Rate,Operating_Point
+Both Faults,3,0,0.0,Primary_F1
+Grip Loss,96,29,30.208333333333332,Primary_F1
+Normal,3473,61,1.756406564929456,Primary_F1
+Protective Stop,160,9,5.625,Primary_F1
+Both Faults,3,0,0.0,Alternative_Recall
+Grip Loss,96,36,37.5,Alternative_Recall
+Normal,3473,221,6.363374604088684,Alternative_Recall
+Protective Stop,160,52,32.5,Alternative_Recall

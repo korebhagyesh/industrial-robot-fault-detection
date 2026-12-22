@@ -1,4 +1,4 @@
-# Industrial Robot Fault Detection
+# Industrial UR3 Robot Fault Detection
 
 A research-based machine learning project for multi-sensor fault detection and condition monitoring of a Universal Robots UR3 collaborative robot using real industrial operational data.
 
